@@ -10,8 +10,8 @@ Deep learning models for image segmentation are trained to assign a class label 
 ### Panoptic segmentation
 
 ## Semantic Segmentation models
-### Convolutional Models
+* ### Convolutional Models
 
-### Fully Convolutional Models
+* ### Fully Convolutional Models
 
-### Transformer Models
+* ### Transformer Models
